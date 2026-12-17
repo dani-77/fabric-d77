@@ -54,7 +54,7 @@ makepkg -si
 
 Everything (Python deps, the launcher binaries, PAM setup) is installed as
 real system packages — no `pip`, no manual steps afterwards.
-The package also installs `eww`, `dgop`, and this shell's copy of the monitor script and configuration.
+The package also installs `eww`, a monitor backend (`atop` on Void, `dgop` on Arch), and this shell's copy of the monitor script and configuration.
 
 ### Void Linux
 
